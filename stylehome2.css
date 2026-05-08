@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background: white;
+    color: #333;
+    background-size: cover;
+    background: url('https://images.unsplash.com/photo-1522163182402-834f871fd851') no-repeat center/cover;
+    background-position: center;
+}
+
+/* Blur background */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: inherit;
+    filter: blur(6px);
+    transform: scale(1.1);
+    z-index: -2;
+}
+
+/* Dark overlay */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+/* HEADER */
+.header {
+    background: white;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 20px solid orange;
+    position: relative;
+}
+
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-title img {
+    width: 70px;
+}
+
+.logo-title h1 {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* HOME */
+.hero {
+    padding: 50px 20px;
+    color: white;
+
+}
+
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.hero-text {
+    text-align: right;
+}
+
+.hero-text h2 {
+    font-size: 45px;
+}
+
+.hero-text span {
+    color: orange;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* PROFILE BOX */
+.profile-box {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.profile-box img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid orange;
+    object-fit: cover;
+}
+
+.profile-box h2 {
+    margin-top: 15px;
+    color: orange;
+}
+
+.profile-box p {
+    color: white;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkorange;
+}
+
+/* ABOUT PAGE */
+.card-profile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+
+    max-width: 1000px;
+    margin: 60px auto;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* LEFT */
+.left {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* RIGHT */
+.right {
+    width: 55%;
+}
+
+.right h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.right p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.right h3 {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    border-top: 1px solid #999;
+    padding-top: 15px;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* SECTION TITLE */
+.section-title,
+.title-achievement {
+    display: inline-block;
+
+    padding: 10px 30px;
+    margin: 40px auto 20px;
+
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: white;
+
+    border: 3px solid orange;
+    border-radius: 10px;
+
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+}
+
+/* PORTFOLIO */
+.portfolio {
+    text-align: center;
+}
+
+.achievement-staff {
+    text-align: center;
+}
+
+/* CARD CONTAINER */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    padding: 20px;
+}
+
+.achievement-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    padding: 20px;
+}
+
+/* CARD */
+.card,
+.card-achievement {
+    background: rgba(255, 255, 255, 0.95);
+
+    width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+    transition: 0.3s ease;
+}
+
+.card:hover,
+.card-achievement:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* IMAGE & VIDEO */
+.card img,
+.card video,
+.card-achievement img,
+.card-achievement video {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* TEXT */
+.card p,
+.card-achievement p {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* PROFILE INFO */
+.profile-info {
+    list-style: none;
+}
+
+.profile-info p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.profile-info strong {
+    color: black;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+
+    background: orange;
+    color: white;
+
+    font-size: 18px;
+    margin-top: 300px;
+}
